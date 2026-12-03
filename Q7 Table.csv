@@ -1,0 +1,131 @@
+neighbourhood_name,total_short_term_listings,missing_registration,percentage_missing
+"Hillcrest Village",41,22,53.66
+Milliken,18,3,16.67
+Steeles,36,6,16.67
+Rouge,28,4,14.29
+"Newtonbrook East",57,7,12.28
+"Bayview Woods-Steeles",25,3,12.00
+"North Riverdale",39,4,10.26
+Kensington-Chinatown,218,22,10.09
+"Church-Yonge Corridor",265,23,8.68
+"Long Branch",27,2,7.41
+"Little Portugal",142,10,7.04
+"York University Heights",44,2,4.55
+"South Riverdale",152,6,3.95
+"Lawrence Park South",27,1,3.70
+"West Humber-Clairville",29,1,3.45
+Trinity-Bellwoods,234,5,2.14
+"Moss Park",353,7,1.98
+Annex,286,4,1.40
+"Newtonbrook West",77,1,1.30
+Niagara,421,5,1.19
+"Waterfront Communities-The Island",1696,16,0.94
+"Regent Park",39,0,0.00
+"Cabbagetown-South St.James Town",59,0,0.00
+"North St.James Town",79,0,0.00
+"Dovercourt-Wallace Emerson-Junction",214,0,0.00
+Roncesvalles,88,0,0.00
+"Junction Area",76,0,0.00
+"Broadview North",17,0,0.00
+Greenwood-Coxwell,60,0,0.00
+University,63,0,0.00
+"Mimico (includes Humber Bay Shores)",90,0,0.00
+"South Parkdale",98,0,0.00
+Parkwoods-Donalda,28,0,0.00
+"The Beaches",103,0,0.00
+"Old East York",26,0,0.00
+"Dufferin Grove",71,0,0.00
+Birchcliffe-Cliffside,56,0,0.00
+"Palmerston-Little Italy",101,0,0.00
+"Bay Street Corridor",205,0,0.00
+Englemount-Lawrence,19,0,0.00
+"East End-Danforth",42,0,0.00
+"Playter Estates-Danforth",23,0,0.00
+Cliffcrest,27,0,0.00
+Danforth,28,0,0.00
+"Mount Pleasant East",35,0,0.00
+"Lawrence Park North",27,0,0.00
+Guildwood,17,0,0.00
+"Bridle Path-Sunnybrook-York Mills",13,0,0.00
+"Runnymede-Bloor West Village",28,0,0.00
+Stonegate-Queensway,63,0,0.00
+Lansing-Westgate,50,0,0.00
+"Casa Loma",21,0,0.00
+"Willowdale West",49,0,0.00
+Leaside-Bennington,23,0,0.00
+"Danforth East York",37,0,0.00
+St.Andrew-Windfields,24,0,0.00
+"Oakwood Village",56,0,0.00
+Wychwood,57,0,0.00
+"Woodbine Corridor",50,0,0.00
+Woodbine-Lumsden,35,0,0.00
+Beechborough-Greenbrook,15,0,0.00
+"High Park-Swansea",68,0,0.00
+"Agincourt South-Malvern West",29,0,0.00
+"West Hill",30,0,0.00
+"Corso Italia-Davenport",52,0,0.00
+"Weston-Pellam Park",46,0,0.00
+Oakridge,23,0,0.00
+"Clanton Park",34,0,0.00
+"High Park North",54,0,0.00
+Bendale,29,0,0.00
+"Victoria Village",16,0,0.00
+Humewood-Cedarvale,21,0,0.00
+"Scarborough Village",11,0,0.00
+"Mount Pleasant West",67,0,0.00
+Weston,23,0,0.00
+"Willowdale East",126,0,0.00
+L'Amoreaux,29,0,0.00
+"Kennedy Park",19,0,0.00
+"Humber Heights-Westmount",20,0,0.00
+"Islington-City Centre West",102,0,0.00
+"New Toronto",41,0,0.00
+"Kingsview Village-The Westway",22,0,0.00
+"Pelmo Park-Humberlea",26,0,0.00
+Downsview-Roding-CFB,62,0,0.00
+"Maple Leaf",15,0,0.00
+"Bedford Park-Nortown",17,0,0.00
+"Tam O'Shanter-Sullivan",39,0,0.00
+Rockcliffe-Smythe,37,0,0.00
+"Banbury-Don Mills",16,0,0.00
+"Etobicoke West Mall",28,0,0.00
+Malvern,38,0,0.00
+"Centennial Scarborough",17,0,0.00
+Humbermede,16,0,0.00
+"Yorkdale-Glen Park",39,0,0.00
+"Thistletown-Beaumond Heights",11,0,0.00
+"Humber Summit",11,0,0.00
+O'Connor-Parkview,40,0,0.00
+Westminster-Branson,19,0,0.00
+Blake-Jones,27,0,0.00
+"Highland Creek",15,0,0.00
+"Glenfield-Jane Heights",20,0,0.00
+Rexdale-Kipling,22,0,0.00
+"Dorset Park",20,0,0.00
+"Bayview Village",35,0,0.00
+Princess-Rosethorn,14,0,0.00
+Yonge-Eglinton,22,0,0.00
+"Eringate-Centennial-West Deane",22,0,0.00
+"Keelesdale-Eglinton West",25,0,0.00
+"Lambton Baby Point",13,0,0.00
+"Agincourt North",26,0,0.00
+"Black Creek",15,0,0.00
+"Markland Wood",13,0,0.00
+Caledonia-Fairbank,23,0,0.00
+Clairlea-Birchmount,32,0,0.00
+"Pleasant View",34,0,0.00
+Wexford/Maryvale,34,0,0.00
+Alderwood,26,0,0.00
+"Mount Dennis",12,0,0.00
+"Eglinton East",11,0,0.00
+"Edenbridge-Humber Valley",14,0,0.00
+"Bathurst Manor",47,0,0.00
+"Don Valley Village",38,0,0.00
+"Forest Hill South",15,0,0.00
+Brookhaven-Amesbury,14,0,0.00
+Willowridge-Martingrove-Richview,18,0,0.00
+"Elms-Old Rexdale",13,0,0.00
+"Briar Hill-Belgravia",31,0,0.00
+"Rosedale-Moore Park",14,0,0.00
+Ionview,23,0,0.00
+Woburn,31,0,0.00
