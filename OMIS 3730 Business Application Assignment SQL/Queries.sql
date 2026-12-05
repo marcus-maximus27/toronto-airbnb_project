@@ -209,7 +209,16 @@ SELECT
 			OR s.license IS NOT NULL
 			THEN 1 ELSE 0
 		END) * 100.0 / COUNT(l.listing_id), 2
-	) AS percentage_potentially_non_compliant
+	) AS percentage_potentially_non_compliant,
+    
+    ROUND(
+		SUM(CASE
+			WHEN l.license IS NULL
+			  OR (l.room_type = 'Entire home/apt' AND l.estimated_occupancy_l365d > 180)
+			  OR (l.room_type = 'Entire home/apt' AND h.host_id IS NOT NULL)
+			  OR s.license IS NOT NULL
+			THEN l.estimated_revenue_l365d ELSE 0
+		END) / 1e6, 1) AS flagged_revenue_cad_m
     
 FROM listing l
 LEFT JOIN multi_home_hosts h
