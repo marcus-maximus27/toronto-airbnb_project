@@ -37,8 +37,8 @@ ORDER BY total_listings DESC;
 SELECT
 	v.licence_status,
     COUNT(*) AS total_listings,
-    ROUND(AVG(l.estimated_occupancy_l365d), 2) AS avg_occupied_nights,
-	ROUND(SUM(l.estimated_revenue_l365d) / 1e6, 1) AS est_revenue_cad_m
+    ROUND(AVG(l.estimated_occupancy_l365d), 2)
+		AS avg_occupied_nights
 FROM  listing l
 JOIN v_listing_compliance v
 	ON l.listing_id = v.listing_id
@@ -185,7 +185,7 @@ AND license LIKE 'STR-%'
 GROUP BY license
 HAVING COUNT(DISTINCT host_id) > 1;
 
--- Calculate the overall potential non-compliance percentage and revenue figure
+-- Calculate the overall potential non-compliance percentage
 SELECT
 	COUNT(l.listing_id) AS total_short_term_listings,
     
@@ -210,7 +210,6 @@ SELECT
 			THEN 1 ELSE 0
 		END) * 100.0 / COUNT(l.listing_id), 2
 	) AS percentage_potentially_non_compliant,
-<<<<<<< HEAD
     
     ROUND(
 		SUM(CASE
@@ -220,16 +219,6 @@ SELECT
 			  OR s.license IS NOT NULL
 			THEN l.estimated_revenue_l365d ELSE 0
 		END) / 1e6, 1) AS flagged_revenue_cad_m
-=======
-
-	ROUND(SUM(CASE
-        WHEN l.license IS NULL
-          OR (l.room_type = 'Entire home/apt' AND l.estimated_occupancy_l365d > 180)
-          OR (l.room_type = 'Entire home/apt' AND h.host_id IS NOT NULL)
-          OR s.license IS NOT NULL
-        THEN l.estimated_revenue_l365d ELSE 0
-    END) / 1e6, 1) AS flagged_revenue_cad_m
->>>>>>> 661d3707dd651466a542fa3eac2785c2ba754610
     
 FROM listing l
 LEFT JOIN multi_home_hosts h
