@@ -38,7 +38,9 @@ SELECT
 	v.licence_status,
     COUNT(*) AS total_listings,
     ROUND(AVG(l.estimated_occupancy_l365d), 2)
-		AS avg_occupied_nights
+		AS avg_occupied_nights,
+	ROUND(SUM(l.estimated_revenue_l365d) / 1e6, 1)
+		AS est_revenue_cad_m
 FROM  listing l
 JOIN v_listing_compliance v
 	ON l.listing_id = v.listing_id
