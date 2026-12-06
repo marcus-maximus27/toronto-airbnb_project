@@ -32,7 +32,8 @@ AND l.room_type <> 'Hotel room'
 GROUP BY licence_status
 ORDER BY total_listings DESC;
 
--- Q3: How many entire-home short-term rentals exceed 180 estimated occupied nights, and do they display registration numbers?
+-- Q3: How many entire-home short-term rentals exceed 180 estimated occupied nights, do they display registration numbers,
+-- and how many estimated revenue do they generate?
 
 SELECT
 	v.licence_status,
@@ -166,7 +167,8 @@ AND l.license IS NULL
 AND r.review_date BETWEEN  '2025-09-18'
 						AND '2026-09-18';
                         
--- Q10: What percentage of short-term rental listings exhibit at least one indicator of potential non-compliance?
+-- Q10: What percentage of short-term rental listings exhibit at least one indicator of potential non-compliance,
+-- and how much estimated revenue do these listing generate?
 
 -- Identify hosts with multiple entire-home short-term rentals
 CREATE TEMPORARY TABLE multi_home_hosts AS
@@ -187,7 +189,7 @@ AND license LIKE 'STR-%'
 GROUP BY license
 HAVING COUNT(DISTINCT host_id) > 1;
 
--- Calculate the overall potential non-compliance percentage
+-- Calculate the overall potential non-compliance percentage and revenue
 SELECT
 	COUNT(l.listing_id) AS total_short_term_listings,
     
